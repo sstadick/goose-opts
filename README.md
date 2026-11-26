@@ -219,8 +219,8 @@ are accepted.
 ### Compiler support
 
 CI pins Goose to
-[`4602c98660676b2cb94bc9b06fec8c65b37fce92`](https://github.com/aardappel/goose/commit/4602c98660676b2cb94bc9b06fec8c65b37fce92)
-(`goose v2026.4-26-g4602c986`, runtime `d521138194f1`). This revision is
+[`1838de45b8823cac6c3e02a431f0134012212d39`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39)
+(`goose v2026.4-86-g1838de4`, runtime `68cc5acec0ef`). This revision is
 verified on Linux x86-64 with TinyCC at `-O0`/`-O2`, GCC, and Clang,
 including API documentation examples and zsh completion. The previous baseline
 `b46099024b9af8a9f54cd76e24953a89c21ccb3a` passed the parser, documentation,
