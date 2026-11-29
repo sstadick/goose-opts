@@ -4,7 +4,7 @@ Define command-line options as a struct in [Goose](https://github.com/aardappel/
 goose-opts parses flags, values, and positional arguments, and generates help
 from the descriptions you put on each field.
 
-**[API reference and examples](API.md)** · [Complete example](examples/basic.goose)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-opts/) · [API reference](https://sstadick.github.io/gooseverse/goose-opts/api/)** · [Complete example](examples/basic.goose)
 
 Experimental: the API is not stable.
 
